@@ -14,3 +14,4 @@ Hosting and setup: see `docs/DEPLOY.md`.
 - `public/manifest.webmanifest`, `public/sw.js` and the icons make it installable.
 - `src/data/` holds the offline copies of courses and quizzes. Live content comes from Supabase.
 - There is no update prompt here. The app updates when you redeploy.
+
